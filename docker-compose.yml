@@ -28,7 +28,7 @@ services:
       MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}
       MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD}
     ports:
-      - "27017:27017"
+      - "27018:27017" # Port par défaut de MongoDB : 27017 ; ici on le mappe sur 27018 pour éviter les conflits avec une éventuelle instance locale
     volumes:
       - mongo_data:/data/db
     restart: unless-stopped
